@@ -23,13 +23,13 @@ export function Experience() {
           </div>
           <p className={styles.company}>{exp.company}</p>
           <ScrollText className={styles.experienceDescription}>{exp.description}</ScrollText>
-          <div className={styles.workPhoto}>
+          {exp.imageUrl && <div className={styles.workPhoto}>
             {failedImages[exp.id] ? (
               <p className={styles.imageFallback}>Workplace photo unavailable.</p>
             ) : (
               <Image src={exp.imageUrl} alt={`Workplace photo for ${exp.company}`} fill sizes="(min-width: 800px) 480px, (min-width: 600px) 640px, 100vw" onError={() => setFailedImages((previous) => ({ ...previous, [exp.id]: true }))} />
             )}
-          </div>
+          </div>}
         </article>
       ))}
     </section>

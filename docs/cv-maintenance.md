@@ -1,21 +1,28 @@
 # CV and profile updates
 
-`lib/profile.json` is the shared source for About copy, contact details, education, the existing catering role, and the portfolio's technical skills. `lib/cv.json` holds the general-purpose resume's objective, qualifications summary, practical skills, and additional work experience. This keeps resume wording independent of the website's developer introduction. The web skills come from Kevin's existing verified project work.
+`lib/profile.json` is the shared source for About copy, contact details, education, work experience, skills, and certifications. Both About and the PDF generator use its experience array and skill groups, so future corrections appear in both places. `lib/cv.json` holds the resume's objective, qualifications summary, and birthday. The birthday is displayed in the CV as requested; the About introduction does not display it.
 
-Edit shared facts in `lib/profile.json` and resume-only content in `lib/cv.json`, then run `python scripts/build_cv.py` with Python, ReportLab, and pypdf. It creates `output/pdf/Kevin_Mercado_CV.pdf` and a readable text copy at `docs/kevin-mercado-cv.md`. The script checks that the resume remains one page and omits the unwanted title, student introduction, social links, and hyperlinks. It uses the Arial fonts installed on Windows.
+## Generate and publish
 
-Render and visually review the PDF before copying it to `public/Kevin_Mercado_CV.pdf`. All website CV buttons use that existing public URL. The original download is backed up locally under the ignored `review/cv/` directory.
+Run `python scripts/build_cv.py` with Python, ReportLab, and pypdf. It creates `output/pdf/Kevin_Mercado_CV.pdf` and readable content in `docs/kevin-mercado-cv.md`. If a PDF viewer locks the default export on Windows, add `--output output/pdf/Kevin_Mercado_CV_Revised.pdf` to save a fresh copy. Arial fonts come from Windows.
 
-If a PDF viewer locks the default export on Windows, use `python scripts/build_cv.py --output output/pdf/Kevin_Mercado_CV_Updated.pdf` to save a fresh copy without closing the viewer. Review that copy, then copy it to the same public download path.
+Render and inspect the exported PDF, then copy that reviewed export to `public/Kevin_Mercado_CV.pdf`. All website download buttons use that public URL. Commit the shared data, generator, readable content, and public PDF, then push to `main` for the existing Vercel deployment. Earlier versions and review captures are under the ignored `review/cv/` directory.
 
-The supplied classroom profile informed the education, existing catering role, and confirmed phone number. Private demographic details were omitted. The resume includes Kevin's college, secondary, and primary schools. Secondary graduation is shown as 2020-2021 and primary graduation as 2016-2017, matching the school years supplied in the original document. No exact graduation day, month, or proficiency rating has been inferred.
+## Content sources and current wording
 
-## General-purpose revision - November 2, 2026
+The original classroom document supplies the confirmed phone number, birthday (January 9, 2005), college entry in 2023, junior high school graduation in 2020-2021, and primary graduation in 2016-2017. The December 2, 2026 supplied resume screenshot adds senior high school graduation in 2022-2023 and the earlier water-refilling and restaurant roles. Education remains undergraduate; no completed degree is claimed.
 
-The CV leads with service work, followed by Microsoft Office and a concise web-development skill group. Kevin confirmed Word, PowerPoint, and Excel, ticket sales for carnival rides at Cinias Carnival, and fryer/cashier/all-around work at Fry 8. The reported dates were approximately July 18 to August 18, 2026 for Cinias Carnival and February 4 to June 18, 2022 for Fry 8, using Kevin's corrected year. The CV uses month/year ranges to reflect that uncertainty. No cash totals, sales figures, job locations, or proficiency levels were added. The existing Head Waiter role is retained from the supplied profile.
+The screenshot's work details are transcribed as follows:
 
-## Resume layout
+- Cave Wellspring Water Refilling Station: Water Refiller, January 18 - April 25, 2019.
+- Kantana Resto Bar: Waiter / Dishwasher, August 13 - December 29, 2019.
+- Dovasugba: Waiter / Dishwasher, December 22, 2020 - February 17, 2021.
+- Fry 8: Fryer / Barista / Cashier, February 6 - June 4, 2022. These dates supersede the earlier approximate February 4 - June 18 range.
 
-The resume uses a US Letter page, bold uppercase name, stacked contact information, plain body text, bold section headings, and bullet descriptions based on a supplied reference. Kevin requested a borderless page with normal reading margins. No enclosing box or page border is drawn. The reference's personal information, jobs, and claims are not copied.
+The previously supplied Head Waiter role at Virtucio Caterers (2023 - present) and Cinias Carnival ticket-sales role (July 18 - August 18, 2026) are retained. The existing confirmed phone number is retained rather than replacing it with the older number in the screenshot. No sales figures, awards, ratings, or extra job duties are invented.
 
-Kevin explicitly excluded the centered title, social links, the Profile label, and the fourth-year BSIT introduction. The resume starts with his name and uses Objective, Summary of Qualifications, Work Experience, Educational Background, Technical Skills, and Certifications sections. Project descriptions and social links remain on the website rather than the printed resume. Service skills remain demonstrated in the work descriptions and qualifications summary; the Technical Skills section contains Microsoft Office and web development.
+Both About and the CV cover service skills, teamwork, multitasking, Microsoft Office, and web development. About now introduces Kevin as ready for work and willing to learn. His website title is Web developer. The real mobile-app project descriptions remain accurate to those projects.
+
+## Layout
+
+The resume remains a simple, borderless, one-page US Letter document with a bold name, contact details, birthday, Objective, Summary of Qualifications, Work Experience, Educational Background, Skills, and Certifications. It has no Curriculum Vitae title, social links, Profile label, fourth-year introduction, enclosing box, or photo. The supplied screenshot informs the facts; it does not replace the previously approved borderless format or website design.

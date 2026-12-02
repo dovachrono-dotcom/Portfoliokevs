@@ -23,7 +23,7 @@ export function Hero() {
       <div className={styles.heroCopy}>
         <div className={styles.heroIdentity}>
         <h1 id="intro-heading" aria-label="Kevin C. Mercado." data-intro-part><span data-glow-word data-theme-motion aria-hidden="true">Kevin</span>{" "}<span data-glow-word data-theme-motion aria-hidden="true">C.</span><br /><span data-glow-word data-theme-motion aria-hidden="true">Mercado</span><span className={styles.heroPeriod} data-glow="period" data-theme-motion aria-hidden="true">.</span></h1>
-        <p className={styles.heroRole} data-glow="subtle-text" data-intro-part>Web &amp; mobile developer</p>
+        <p className={styles.heroRole} data-glow="subtle-text" data-intro-part>{PORTFOLIO.role}</p>
         </div>
         <p className={styles.introduction} data-glow="subtle-text" data-intro-part>I turn everyday problems into thoughtful digital experiences. From the first idea to the final interaction.</p>
         <div className={styles.heroActions} data-intro-part>

@@ -15,7 +15,7 @@ const sora = Sora({ subsets: ["latin"], variable: "--font-sora" });
 
 export const metadata: Metadata = {
   title: { default: "Kevin C. Mercado", template: "%s — Kevin Mercado" },
-  description: "Web and mobile development by Kevin C. Mercado.",
+  description: "Web development by Kevin C. Mercado.",
 };
 
 export default function RootLayout({

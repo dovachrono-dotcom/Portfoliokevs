@@ -36,6 +36,8 @@
 .skillGroup li { padding: 5px 10px; border: 1px solid hsl(var(--border)); border-radius: 6px; font-size: 12px; line-height: 1.6; background: hsl(var(--card)); }
 .page .otherSkills { margin-top: 24px; font-size: 14px; color: hsl(var(--muted-foreground)); }
 .otherSkills strong { font-weight: 500; color: hsl(var(--foreground)); }
+.otherSkills a { color: hsl(var(--foreground)); text-decoration: underline; text-decoration-color: hsl(var(--border)); text-underline-offset: 4px; }
+.otherSkills a:hover { color: hsl(var(--primary)); text-decoration-color: currentColor; }
 .backgroundGrid { display: grid; gap: 40px; border-top: 1px solid hsl(var(--border)); padding-top: 28px; }
 .backgroundSection { min-width: 0; }
 .educationList { margin-top: 8px; }

@@ -6,13 +6,15 @@ Mobile no.: +63 981 251 3789
 
 Email: kevinmercado987@gmail.com
 
+Birthday: January 9, 2005
+
 ## Objective:
 
 To find an opportunity where I can use my customer service, food service, and computer skills while learning new responsibilities and supporting the team.
 
 ## Summary of Qualifications:
 
-Experience in catering service, cashiering, food preparation, and carnival ticket sales. Familiar with Microsoft Word, Excel, and PowerPoint, with hands-on experience in web development.
+Customer service experience in food service, catering, ticket sales, and water refilling. Skills in Microsoft Office and web development, with teamwork and multitasking.
 
 ## WORK EXPERIENCE:
 
@@ -24,15 +26,33 @@ Experience in catering service, cashiering, food preparation, and carnival ticke
 
 ### Ticket Seller, Cinias Carnival
 
-July - August 2026
+July 18 - August 18, 2026
 
 - Sold tickets for carnival rides.
 
-### Fryer / Cashier (All-around), Fry 8
+### Fryer / Barista / Cashier, Fry 8
 
-February - June 2022
+February 6 - June 4, 2022
 
-- Prepared fried food, handled cashier duties, and helped with general shop tasks.
+- Prepared fried food and drinks, handled cashier duties, and helped with general shop tasks.
+
+### Waiter / Dishwasher, Dovasugba
+
+December 22, 2020 - February 17, 2021
+
+- Served customers and washed dishes.
+
+### Waiter / Dishwasher, Kantana Resto Bar
+
+August 13 - December 29, 2019
+
+- Served customers and washed dishes.
+
+### Water Refiller, Cave Wellspring Water Refilling Station
+
+January 18 - April 25, 2019
+
+- Refilled water containers.
 
 ## EDUCATIONAL BACKGROUND:
 
@@ -40,17 +60,22 @@ February - June 2022
   Bachelor of Science in Information Technology
   2023 - present
 
-- **Secondary:** Cordova National High School
+- **Senior high school:** Cordova National High School
+  Graduated: 2022-2023
+
+- **Junior high school:** Cordova National High School
   Graduated: 2020-2021
 
 - **Primary:** Cordova Central School
   Graduated: 2016-2017
 
-## TECHNICAL SKILLS:
+## SKILLS:
 
-- **Microsoft Office:** Word, Excel, PowerPoint
+- **Service & teamwork:** Customer service, Food preparation, Cashiering, Ticket sales, Teamwork, Hardworking, Multitasking, Working with minimal supervision
 
-- **Web development:** React, Next.js, TypeScript, Tailwind CSS
+- **Microsoft Office:** Word, PowerPoint, Excel
+
+- **Web development:** React, Next.js, TypeScript, Tailwind CSS, Node.js, PostgreSQL
 
 ## CERTIFICATIONS:
 

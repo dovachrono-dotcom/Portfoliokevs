@@ -1,16 +1,16 @@
 {
   "name": "Kevin C. Mercado",
-  "role": "Web & mobile developer",
+  "role": "Web developer",
   "email": "kevinmercado987@gmail.com",
   "phone": {
     "display": "+63 981 251 3789",
     "href": "tel:+639812513789"
   },
   "location": "Cordova, Cebu, Philippines",
-  "summary": "Fourth-year BSIT student at Cordova Public College who builds web and mobile applications. My projects include an educational medicinal-plant platform, a browser-based ID photo editor, and a camera app. I am interested in AI-assisted development and practical tools for everyday use.",
-  "about": "I’m Kevin, a fourth-year Bachelor of Science in Information Technology student at Cordova Public College in Cordova, Cebu. I started college in 2023 and enjoy learning through practical web and mobile projects.",
-  "approach": "I’m interested in AI and technology trends, including AI-assisted coding. My projects give me a way to explore those interests while building tools people can use, from preparing ID photos to learning about Philippine medicinal plants.",
-  "interests": "Outside development, I enjoy rock music, reading books, playing games, and outdoor activities. My other skills include bartending and multitasking.",
+  "summary": "Ready to work, learn new responsibilities, and contribute to a team. Experienced in customer service, food preparation, cashiering, and ticket sales, with skills in Microsoft Office and web development.",
+  "about": "I’m Kevin, based in Cordova, Cebu, and ready for new work opportunities. My experience in food service, cashiering, ticket sales, and catering has taught me to work with people, handle different tasks, and support a team.",
+  "approach": "I’m willing to learn new responsibilities and bring the same practical approach to web development. I build useful tools, from preparing ID photos to learning about Philippine medicinal plants, and enjoy exploring AI and technology along the way.",
+  "interests": "Outside work, I enjoy rock music, reading books, playing games, and outdoor activities.",
   "leadership": {
     "role": "Class councilor",
     "organization": "BSIT 4B, Cordova Public College",
@@ -21,11 +21,17 @@
       "school": "Cordova Public College",
       "qualification": "Bachelor of Science in Information Technology",
       "period": "2023 - present",
-      "detail": "Fourth-year student"
+      "detail": "Undergraduate"
     },
     {
       "school": "Cordova National High School",
-      "qualification": "High school",
+      "qualification": "Senior high school",
+      "period": "Graduated 2022-2023",
+      "detail": ""
+    },
+    {
+      "school": "Cordova National High School",
+      "qualification": "Junior high school",
       "period": "Graduated 2020-2021",
       "detail": ""
     },
@@ -38,28 +44,66 @@
   ],
   "skillGroups": [
     {
-      "title": "Frontend",
-      "description": "The interface for HerbalAI’s plant library, assistant, and community pages.",
-      "technologies": ["Next.js", "React", "TypeScript", "Tailwind CSS"]
+      "title": "Service & teamwork",
+      "description": "Practical skills from customer-facing jobs, food service, and day-to-day work.",
+      "skills": ["Customer service", "Food preparation", "Cashiering", "Ticket sales", "Teamwork", "Hardworking", "Multitasking", "Working with minimal supervision"]
     },
     {
-      "title": "Backend & data",
-      "description": "The API and database behind accounts, plant records, and community content.",
-      "technologies": ["Node.js", "Express", "PostgreSQL", "Prisma"]
+      "title": "Microsoft Office",
+      "description": "Computer skills for documents, presentations, and spreadsheets.",
+      "skills": ["Word", "PowerPoint", "Excel"]
     },
     {
-      "title": "AI, search & live features",
-      "description": "Source-grounded answers with retrieval-augmented generation (RAG), vector search, live events, and image storage.",
-      "technologies": ["Gemini API", "RAG", "pgvector", "Socket.IO", "Cloudinary"]
+      "title": "Web development",
+      "description": "Hands-on experience from my capstone and personal web projects.",
+      "skills": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Node.js", "PostgreSQL"]
     }
   ],
-  "otherSkills": ["Flutter", "Kotlin", "CameraX", "PWA"],
-  "experience": {
-    "role": "Head Waiter",
-    "company": "Virtucio Caterers",
-    "period": "2023 - present",
-    "description": "Lead the service team in communicating with clients and providing attentive service."
-  },
+  "experience": [
+    {
+      "id": "virtucio-caterers",
+      "role": "Head Waiter",
+      "company": "Virtucio Caterers",
+      "period": "2023 - present",
+      "description": "Lead the service team in communicating with clients and providing attentive service.",
+      "imageUrl": "/virt.jpg"
+    },
+    {
+      "id": "cinias-carnival",
+      "role": "Ticket Seller",
+      "company": "Cinias Carnival",
+      "period": "July 18 - August 18, 2026",
+      "description": "Sold tickets for carnival rides."
+    },
+    {
+      "id": "fry-8",
+      "role": "Fryer / Barista / Cashier",
+      "company": "Fry 8",
+      "period": "February 6 - June 4, 2022",
+      "description": "Prepared fried food and drinks, handled cashier duties, and helped with general shop tasks."
+    },
+    {
+      "id": "dovasugba",
+      "role": "Waiter / Dishwasher",
+      "company": "Dovasugba",
+      "period": "December 22, 2020 - February 17, 2021",
+      "description": "Served customers and washed dishes."
+    },
+    {
+      "id": "kantana-resto-bar",
+      "role": "Waiter / Dishwasher",
+      "company": "Kantana Resto Bar",
+      "period": "August 13 - December 29, 2019",
+      "description": "Served customers and washed dishes."
+    },
+    {
+      "id": "cave-wellspring",
+      "role": "Water Refiller",
+      "company": "Cave Wellspring Water Refilling Station",
+      "period": "January 18 - April 25, 2019",
+      "description": "Refilled water containers."
+    }
+  ],
   "certifications": [
     { "title": "Creative Web Design", "issuer": "TESDA", "date": "June 2024" },
     { "title": "Cookery NC II", "issuer": "TESDA", "date": "March 2024" }

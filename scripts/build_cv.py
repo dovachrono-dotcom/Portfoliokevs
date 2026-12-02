@@ -39,16 +39,17 @@ def build(output=OUTPUT):
     pdfmetrics.registerFont(TTFont("CVArialBold", str(font_dir / "arialbd.ttf")))
     pdfmetrics.registerFontFamily("CVArial", normal="CVArial", bold="CVArialBold")
     body = ParagraphStyle(
-        "Body", fontName="CVArial", fontSize=10.5, leading=14,
+        "Body", fontName="CVArial", fontSize=10, leading=13,
         textColor=colors.black, spaceAfter=0,
     )
     styles = {
         "body": body,
         "name": ParagraphStyle("Name", parent=body, fontName="CVArialBold", fontSize=16, leading=22),
-        "intro_label": ParagraphStyle("IntroLabel", parent=body, fontName="CVArialBold", spaceBefore=14, spaceAfter=3),
-        "section": ParagraphStyle("Section", parent=body, fontName="CVArialBold", fontSize=11.5, leading=16, spaceBefore=13, spaceAfter=7),
-        "job": ParagraphStyle("Job", parent=body, fontName="CVArialBold", leading=15),
-        "bullet": ParagraphStyle("Bullet", parent=body, leftIndent=19, bulletIndent=4, bulletFontName="CVArial", bulletFontSize=10.5),
+        "intro_label": ParagraphStyle("IntroLabel", parent=body, fontName="CVArialBold", spaceBefore=8, spaceAfter=3),
+        "section": ParagraphStyle("Section", parent=body, fontName="CVArialBold", fontSize=11, leading=14, spaceBefore=10, spaceAfter=5),
+        "job": ParagraphStyle("Job", parent=body, fontName="CVArialBold", leading=13),
+        "date": ParagraphStyle("Date", parent=body, fontSize=9, leading=11.5),
+        "bullet": ParagraphStyle("Bullet", parent=body, leftIndent=14, bulletIndent=2, bulletFontName="CVArial", bulletFontSize=10),
     }
     story = []
     markdown = [
@@ -56,6 +57,7 @@ def build(output=OUTPUT):
         PROFILE["location"], "",
         f'Mobile no.: {PROFILE["phone"]["display"]}', "",
         f'Email: {PROFILE["email"]}', "",
+        f'Birthday: {CV["birthday"]}', "",
     ]
 
     def p(text, style="body", bullet=False):
@@ -72,7 +74,8 @@ def build(output=OUTPUT):
         p(safe(PROFILE["location"])),
         p(f'Mobile no.: {safe(PROFILE["phone"]["display"])}'),
         p(f'Email: {safe(PROFILE["email"])}'),
-        Spacer(1, 9),
+        p(f'Birthday: {safe(CV["birthday"])}'),
+        Spacer(1, 3),
     ])
 
     section("Objective:", p(safe(CV["objective"])), "intro_label")
@@ -80,18 +83,16 @@ def build(output=OUTPUT):
     section("Summary of Qualifications:", p(safe(CV["summary"])), "intro_label")
     markdown.extend([plain(CV["summary"]), ""])
 
-    experience = [PROFILE["experience"], *CV["additionalExperience"]]
-    for index, work in enumerate(experience):
+    for index, work in enumerate(PROFILE["experience"]):
         block = [
             p(f'{safe(work["role"])}, {safe(work["company"])}', "job"),
-            p(safe(work["period"])),
-            Spacer(1, 2),
+            p(safe(work["period"]), "date"),
             p(safe(work["description"]), "bullet", bullet=True),
         ]
         if index == 0:
             section("WORK EXPERIENCE:", block)
         else:
-            story.extend([Spacer(1, 9), KeepTogether(block)])
+            story.extend([Spacer(1, 5), KeepTogether(block)])
         markdown.extend([
             f'### {work["role"]}, {work["company"]}', "",
             work["period"], "", f'- {work["description"]}', "",
@@ -100,23 +101,24 @@ def build(output=OUTPUT):
     college = PROFILE["education"][0]
     college_text = (
         f'<b>College:</b> {safe(college["school"])}<br/>'
-        f'{safe(college["qualification"])}<br/>{safe(college["period"])}'
+        f'{safe(college["qualification"])} | {safe(college["period"])}'
     )
     section("EDUCATIONAL BACKGROUND:", p(college_text, "bullet", bullet=True))
     markdown.extend([
         f'- **College:** {college["school"]}',
         f'  {college["qualification"]}', f'  {college["period"]}', "",
     ])
-    for label, school in zip(["Secondary", "Primary"], PROFILE["education"][1:]):
+    for school in PROFILE["education"][1:]:
+        label = "Primary" if school["qualification"] == "Elementary education" else school["qualification"].capitalize()
         graduation = school["period"].removeprefix("Graduated ")
-        school_text = f'<b>{label}:</b> {safe(school["school"])}<br/>Graduated: {safe(graduation)}'
+        school_text = f'<b>{label}:</b> {safe(school["school"])} | Graduated: {safe(graduation)}'
         story.extend([Spacer(1, 4), p(school_text, "bullet", bullet=True)])
         markdown.extend([f'- **{label}:** {school["school"]}', f'  Graduated: {graduation}', ""])
 
-    for index, group in enumerate(CV["skillGroups"]):
+    for index, group in enumerate(PROFILE["skillGroups"]):
         line = p(f'<b>{safe(group["title"])}:</b> {safe(", ".join(group["skills"]))}')
         if index == 0:
-            section("TECHNICAL SKILLS:", line)
+            section("SKILLS:", line)
         else:
             story.extend([Spacer(1, 2), line])
         markdown.extend([f'- **{group["title"]}:** {", ".join(group["skills"])}', ""])
@@ -131,8 +133,8 @@ def build(output=OUTPUT):
 
     output.parent.mkdir(parents=True, exist_ok=True)
     doc = SimpleDocTemplate(
-        str(output), pagesize=letter, rightMargin=72, leftMargin=72,
-        topMargin=48, bottomMargin=48, title=f'{PROFILE["name"]} - Resume',
+        str(output), pagesize=letter, rightMargin=44, leftMargin=44,
+        topMargin=36, bottomMargin=36, title=f'{PROFILE["name"]} - Resume',
         author=PROFILE["name"], subject="Customer service, food service, office tools, and web development",
         allowSplitting=1,
     )

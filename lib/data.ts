@@ -18,17 +18,7 @@ export const RESUME_DATA = {
   },
   education: PROFILE.education,
   skillGroups: PROFILE.skillGroups,
-  otherSkills: PROFILE.otherSkills,
-  experience: [
-    {
-      id: "job-1",
-      role: PROFILE.experience.role,
-      company: PROFILE.experience.company,
-      date: PROFILE.experience.period,
-      description: PROFILE.experience.description,
-      imageUrl: "/virt.jpg"
-    },
-  ],
+  experience: PROFILE.experience.map((job) => ({ ...job, date: job.period })),
   projects: FEATURED_PROJECTS.map((project) => ({
       id: project.id,
       title: project.title,

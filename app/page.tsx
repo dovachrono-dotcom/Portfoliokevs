@@ -12,8 +12,8 @@ import styles from "./page.module.css";
 import { MotionProvider } from "@/components/provider/MotionProvider";
 
 export const metadata: Metadata = {
-  title: { absolute: "Kevin C. Mercado — Web & Mobile Developer" },
-  description: "Independent web and mobile development by Kevin C. Mercado. Explore HerbalAI, Porma Studio, Digicam, and FCFS Scheduler.",
+  title: { absolute: "Kevin C. Mercado — Web Developer" },
+  description: "Web development by Kevin C. Mercado. Explore HerbalAI, Porma Studio, Digicam, and FCFS Scheduler.",
 };
 
 export default function Home() {
@@ -30,8 +30,8 @@ export default function Home() {
         <div className={styles.aboutPortrait}><ThemePortrait sizes="(max-width: 700px) 130px, 300px" /></div>
         <div className={styles.aboutText}>
           <ScrollText as="h2" id="about-heading">Curious by nature.<br />A builder at heart.</ScrollText>
-          <ScrollText>I’m Kevin, an IT student who enjoys figuring out how things work—and how to make them work a little better.</ScrollText>
-          <ScrollText>My interests sit where web development, mobile experiences, and AI meet. I learn by building: an ID photo tool, a pocket camera, a platform for Philippine herbal knowledge. Each project starts with a real problem and teaches me something new.</ScrollText>
+          <ScrollText>I’m Kevin, ready for new work opportunities and willing to learn. My background combines customer service, food service, and hands-on web development.</ScrollText>
+          <ScrollText>I enjoy figuring out how things work and building useful tools, from an ID photo editor to a platform for Philippine medicinal plants. Each project starts with a real problem and teaches me something new.</ScrollText>
           <Link className="text-link" href="/about">A little more about me <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </div>
       </section>

@@ -1,28 +1,5 @@
 {
   "objective": "To find an opportunity where I can use my customer service, food service, and computer skills while learning new responsibilities and supporting the team.",
-  "summary": "Experience in catering service, cashiering, food preparation, and carnival ticket sales. Familiar with Microsoft Word, Excel, and PowerPoint, with hands-on experience in web development.",
-  "skillGroups": [
-    {
-      "title": "Microsoft Office",
-      "skills": ["Word", "Excel", "PowerPoint"]
-    },
-    {
-      "title": "Web development",
-      "skills": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
-    }
-  ],
-  "additionalExperience": [
-    {
-      "role": "Ticket Seller",
-      "company": "Cinias Carnival",
-      "period": "July - August 2026",
-      "description": "Sold tickets for carnival rides."
-    },
-    {
-      "role": "Fryer / Cashier (All-around)",
-      "company": "Fry 8",
-      "period": "February - June 2022",
-      "description": "Prepared fried food, handled cashier duties, and helped with general shop tasks."
-    }
-  ]
+  "summary": "Customer service experience in food service, catering, ticket sales, and water refilling. Skills in Microsoft Office and web development, with teamwork and multitasking.",
+  "birthday": "January 9, 2005"
 }

@@ -13,20 +13,20 @@ export function Skills() {
         <Terminal size={20} aria-hidden="true" /> Skills
       </h2>
       <ScrollText className={styles.sectionIntro}>
-        The technologies I use in <a href={capstone.url} target="_blank" rel="noopener noreferrer">HerbalAI<span className="sr-only"> (opens in a new tab)</span></a>, my capstone thesis project.
+        Skills I bring from customer service, day-to-day work, and building web projects.
       </ScrollText>
       <div className={styles.skillGroups}>
         {RESUME_DATA.skillGroups.map((group) => (
           <div key={group.title} className={styles.skillGroup}>
             <ScrollText as="h3">{group.title}</ScrollText>
             <ScrollText>{group.description}</ScrollText>
-            <ul aria-label={`${group.title} technologies`}>
-              {group.technologies.map((skill) => <li key={skill}>{skill}</li>)}
+            <ul aria-label={`${group.title} skills`}>
+              {group.skills.map((skill) => <li key={skill}>{skill}</li>)}
             </ul>
           </div>
         ))}
       </div>
-      <ScrollText className={styles.otherSkills}><strong>Also used in my side projects:</strong> {RESUME_DATA.otherSkills.join(", ")}.</ScrollText>
+      <ScrollText className={styles.otherSkills}>My web experience includes <a href={capstone.url} target="_blank" rel="noopener noreferrer">HerbalAI<span className="sr-only"> (opens in a new tab)</span></a>, my capstone thesis project, alongside personal tools such as Porma Studio.</ScrollText>
     </section>
   );
 }
