@@ -118,14 +118,16 @@ def build(output=OUTPUT):
     markdown.extend([f'- {capstone_line}', ""])
     text_lines.extend([capstone_line, ""])
     for school in PROFILE["education"][1:]:
-        label = "Primary" if school["qualification"] == "Elementary education" else school["qualification"].capitalize()
+        label = "Elementary" if school["qualification"] == "Elementary education" else school["qualification"].capitalize()
         graduation = school["period"].removeprefix("Graduated ")
         school_text = f'<b>{label}:</b> {safe(school["school"])} | Graduated: {safe(graduation)}'
         story.extend([Spacer(1, 4), p(school_text, "bullet", bullet=True)])
         markdown.extend([f'- **{label}:** {school["school"]}', f'  Graduated: {graduation}', ""])
         text_lines.extend([f'{label}: {school["school"]} | Graduated: {graduation}', ""])
 
-    story.append(Spacer(1, 4))
+    story.extend([Spacer(1, 6), p("<b>Certificates</b>"), Spacer(1, 2)])
+    markdown.extend(["### Certificates", ""])
+    text_lines.extend(["Certificates", ""])
     for cert in PROFILE["certifications"]:
         line = f'{cert["title"]} | {cert["issuer"]} | {cert["date"]}'
         story.append(p(safe(line), "bullet", bullet=True))

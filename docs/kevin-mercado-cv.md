@@ -79,8 +79,10 @@ January 18 - April 25, 2019
 - **Junior high school:** Cordova National High School
   Graduated: 2020-2021
 
-- **Primary:** Cordova Central School
+- **Elementary:** Cordova Central School
   Graduated: 2016-2017
+
+### Certificates
 
 - Creative Web Design | TESDA | June 2024
 

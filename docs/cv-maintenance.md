@@ -27,6 +27,6 @@ Kevin clarified that HerbalAI was a three-member thesis project and he was its p
 
 ## Layout
 
-The resume uses five sections in this order: Contact Info, Professional Summary, Work Experience, Skills, Education. Its summary is exactly three short lines and targets general entry-level work. Certifications are retained under Education. The document is a single-column, borderless, one-page US Letter PDF with selectable text, plus a plain-text export. It has no tables, graphics, icons, social links, Curriculum Vitae title, Profile label, or fourth-year introduction.
+The resume uses five sections in this order: Contact Info, Professional Summary, Work Experience, Skills, Education. Its summary is exactly three short lines and targets general entry-level work. Certifications are retained under Education with a bold Certificates subheading. Elementary is used as the school-level label, as requested in the PDF review. The document is a single-column, borderless, one-page US Letter PDF with selectable text, plus a plain-text export. It has no tables, graphics, icons, social links, Curriculum Vitae title, Profile label, or fourth-year introduction.
 
 Bullets start with action verbs and contain only supplied duties. Kevin approved keeping one or two bullets for roles with limited confirmed duties instead of padding them to three to five. Filler such as hardworking and team player was removed. Dates, employers, job titles, phone number, birthday, and educational facts remain grounded in his supplied information.
