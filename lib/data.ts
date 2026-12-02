@@ -10,6 +10,7 @@ export const RESUME_DATA = {
     approach: PROFILE.approach,
     interests: PROFILE.interests,
     leadership: PROFILE.leadership,
+    capstone: PROFILE.capstone,
     avatar: "/portraits/kevin-light.png",
     social: [
       { label: "GitHub", url: "https://github.com/ultrakevin143" },

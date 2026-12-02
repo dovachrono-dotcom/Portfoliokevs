@@ -38,9 +38,9 @@ export type FeaturedProject = {
 
 export const FEATURED_PROJECTS: FeaturedProject[] = [
   {
-    id: "herbalai", title: "HerbalAI", category: "Capstone thesis project · Full-stack platform",
-    description: "Capstone thesis project: A Philippine medicinal-plant library with a source-grounded AI assistant and community features.",
-    summary: "A Philippine medicinal-plant library with a source-grounded AI assistant.",
+    id: "herbalai", title: "HerbalAI", category: "Capstone thesis project · Project manager",
+    description: "A Philippine medicinal-plant library with a source-grounded AI assistant and community features, built by our three-member thesis team. My role was project manager.",
+    summary: "Our three-member capstone team's medicinal-plant library and source-grounded AI assistant.",
     tech: ["Next.js", "Node.js", "PostgreSQL", "Gemini AI"],
     image: "/projects/herbalai.webp",
     imageAlt: "The live HerbalAI homepage, showing its Philippine medicinal-plant library and educational Dr. Ai assistant.",

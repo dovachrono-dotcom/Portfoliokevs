@@ -45,91 +45,92 @@ def build(output=OUTPUT):
     styles = {
         "body": body,
         "name": ParagraphStyle("Name", parent=body, fontName="CVArialBold", fontSize=16, leading=22),
-        "intro_label": ParagraphStyle("IntroLabel", parent=body, fontName="CVArialBold", spaceBefore=8, spaceAfter=3),
         "section": ParagraphStyle("Section", parent=body, fontName="CVArialBold", fontSize=11, leading=14, spaceBefore=10, spaceAfter=5),
-        "job": ParagraphStyle("Job", parent=body, fontName="CVArialBold", leading=13),
-        "date": ParagraphStyle("Date", parent=body, fontSize=9, leading=11.5),
         "bullet": ParagraphStyle("Bullet", parent=body, leftIndent=14, bulletIndent=2, bulletFontName="CVArial", bulletFontSize=10),
     }
     story = []
-    markdown = [
-        f'# {PROFILE["name"].upper()}', "",
-        PROFILE["location"], "",
-        f'Mobile no.: {PROFILE["phone"]["display"]}', "",
-        f'Email: {PROFILE["email"]}', "",
-        f'Birthday: {CV["birthday"]}', "",
-    ]
+    markdown = [f'# {PROFILE["name"].upper()}', ""]
+    text_lines = [PROFILE["name"].upper(), ""]
 
     def p(text, style="body", bullet=False):
-        return Paragraph(text, styles[style], bulletText="\u2022" if bullet else None)
+        return Paragraph(text, styles[style], bulletText="-" if bullet else None)
 
     def section(title, first, style="section"):
         content = first if isinstance(first, list) else [first]
         story.append(KeepTogether([p(title, style), *content]))
         markdown.extend([f"## {title}", ""])
+        text_lines.extend([title, ""])
 
-    story.extend([
-        p(safe(PROFILE["name"].upper()), "name"),
-        Spacer(1, 2),
-        p(safe(PROFILE["location"])),
-        p(f'Mobile no.: {safe(PROFILE["phone"]["display"])}'),
-        p(f'Email: {safe(PROFILE["email"])}'),
-        p(f'Birthday: {safe(CV["birthday"])}'),
-        Spacer(1, 3),
-    ])
+    story.append(p(safe(PROFILE["name"].upper()), "name"))
+    contact_lines = [
+        PROFILE["location"],
+        f'{PROFILE["phone"]["display"]} | {PROFILE["email"]}',
+        f'Birthday: {CV["birthday"]}',
+    ]
+    section("Contact Info", [p(safe(line)) for line in contact_lines])
+    markdown.extend([*contact_lines, ""])
+    text_lines.extend([*contact_lines, ""])
 
-    section("Objective:", p(safe(CV["objective"])), "intro_label")
-    markdown.extend([plain(CV["objective"]), ""])
-    section("Summary of Qualifications:", p(safe(CV["summary"])), "intro_label")
-    markdown.extend([plain(CV["summary"]), ""])
+    if len(CV["summaryLines"]) != 3:
+        raise ValueError("The professional summary must contain three lines.")
+    section("Professional Summary", [p(safe(line)) for line in CV["summaryLines"]])
+    markdown.extend([*CV["summaryLines"], ""])
+    text_lines.extend([*CV["summaryLines"], ""])
 
     for index, work in enumerate(PROFILE["experience"]):
         block = [
-            p(f'{safe(work["role"])}, {safe(work["company"])}', "job"),
-            p(safe(work["period"]), "date"),
-            p(safe(work["description"]), "bullet", bullet=True),
+            p(f'<b>{safe(work["role"])} | {safe(work["company"])}</b> <font size="9">| {safe(work["period"])}</font>'),
+            *[p(safe(duty), "bullet", bullet=True) for duty in work["duties"]],
         ]
         if index == 0:
-            section("WORK EXPERIENCE:", block)
+            section("Work Experience", block)
         else:
             story.extend([Spacer(1, 5), KeepTogether(block)])
         markdown.extend([
             f'### {work["role"]}, {work["company"]}', "",
-            work["period"], "", f'- {work["description"]}', "",
+            work["period"], "", *[f'- {duty}' for duty in work["duties"]], "",
         ])
+        text_lines.extend([f'{work["role"]} | {work["company"]}', work["period"], *[f'- {duty}' for duty in work["duties"]], ""])
+
+    for index, group in enumerate(PROFILE["skillGroups"]):
+        line = p(f'<b>{safe(group["title"])}:</b> {safe(", ".join(group["skills"]))}')
+        if index == 0:
+            section("Skills", line)
+        else:
+            story.extend([Spacer(1, 2), line])
+        markdown.extend([f'- **{group["title"]}:** {", ".join(group["skills"])}', ""])
+        text_lines.extend([f'{group["title"]}: {", ".join(group["skills"])}', ""])
 
     college = PROFILE["education"][0]
     college_text = (
         f'<b>College:</b> {safe(college["school"])}<br/>'
-        f'{safe(college["qualification"])} | {safe(college["period"])}'
+        f'{safe(college["qualification"])} | {safe(college["period"])} | {safe(college["detail"])}'
     )
-    section("EDUCATIONAL BACKGROUND:", p(college_text, "bullet", bullet=True))
+    section("Education", p(college_text, "bullet", bullet=True))
     markdown.extend([
         f'- **College:** {college["school"]}',
         f'  {college["qualification"]}', f'  {college["period"]}', "",
     ])
+    text_lines.extend([college["school"], college["qualification"], f'{college["period"]} | {college["detail"]}', ""])
+    capstone = PROFILE["capstone"]
+    capstone_line = f'{capstone["role"]} - {capstone["name"]} capstone thesis | {capstone["teamSize"]}-member team'
+    story.extend([Spacer(1, 3), p(safe(capstone_line), "bullet", bullet=True)])
+    markdown.extend([f'- {capstone_line}', ""])
+    text_lines.extend([capstone_line, ""])
     for school in PROFILE["education"][1:]:
         label = "Primary" if school["qualification"] == "Elementary education" else school["qualification"].capitalize()
         graduation = school["period"].removeprefix("Graduated ")
         school_text = f'<b>{label}:</b> {safe(school["school"])} | Graduated: {safe(graduation)}'
         story.extend([Spacer(1, 4), p(school_text, "bullet", bullet=True)])
         markdown.extend([f'- **{label}:** {school["school"]}', f'  Graduated: {graduation}', ""])
+        text_lines.extend([f'{label}: {school["school"]} | Graduated: {graduation}', ""])
 
-    for index, group in enumerate(PROFILE["skillGroups"]):
-        line = p(f'<b>{safe(group["title"])}:</b> {safe(", ".join(group["skills"]))}')
-        if index == 0:
-            section("SKILLS:", line)
-        else:
-            story.extend([Spacer(1, 2), line])
-        markdown.extend([f'- **{group["title"]}:** {", ".join(group["skills"])}', ""])
-
-    for index, cert in enumerate(PROFILE["certifications"]):
-        line = p(f'{safe(cert["title"])} | {safe(cert["issuer"])} | {safe(cert["date"])}')
-        if index == 0:
-            section("CERTIFICATIONS:", line)
-        else:
-            story.append(line)
+    story.append(Spacer(1, 4))
+    for cert in PROFILE["certifications"]:
+        line = f'{cert["title"]} | {cert["issuer"]} | {cert["date"]}'
+        story.append(p(safe(line), "bullet", bullet=True))
         markdown.extend([f'- {cert["title"]} | {cert["issuer"]} | {cert["date"]}', ""])
+        text_lines.extend([line, ""])
 
     output.parent.mkdir(parents=True, exist_ok=True)
     doc = SimpleDocTemplate(
@@ -150,8 +151,11 @@ def build(output=OUTPUT):
         raise RuntimeError("The supplied format should not contain hyperlinks.")
     EDITABLE.parent.mkdir(parents=True, exist_ok=True)
     EDITABLE.write_text(plain("\n".join(markdown)).rstrip() + "\n", encoding="utf-8")
+    text_output = output.with_suffix(".txt")
+    text_output.write_text(plain("\n".join(text_lines)).rstrip() + "\n", encoding="utf-8")
     print(f"Created one-page PDF: {output}")
     print(f"Saved editable content: {EDITABLE}")
+    print(f"Saved plain text: {text_output}")
 
 
 if __name__ == "__main__":

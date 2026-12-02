@@ -16,6 +16,7 @@ export function Education() {
             <ScrollText>{item.qualification}{item.detail && ` · ${item.detail}`}</ScrollText>
             <p className={styles.meta}>{item.period}</p>
             {index === 0 && <ScrollText className={styles.leadership}>{RESUME_DATA.profile.leadership.description}</ScrollText>}
+            {index === 0 && <ScrollText className={styles.leadership}>{RESUME_DATA.profile.capstone.name} capstone: {RESUME_DATA.profile.capstone.role}, {RESUME_DATA.profile.capstone.teamSize}-member team.</ScrollText>}
           </article>
         ))}
       </div>

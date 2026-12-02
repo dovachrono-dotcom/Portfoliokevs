@@ -26,7 +26,7 @@ export function Skills() {
           </div>
         ))}
       </div>
-      <ScrollText className={styles.otherSkills}>My web experience includes <a href={capstone.url} target="_blank" rel="noopener noreferrer">HerbalAI<span className="sr-only"> (opens in a new tab)</span></a>, my capstone thesis project, alongside personal tools such as Porma Studio.</ScrollText>
+      <ScrollText className={styles.otherSkills}>I served as project manager for <a href={capstone.url} target="_blank" rel="noopener noreferrer">HerbalAI<span className="sr-only"> (opens in a new tab)</span></a>, our three-member capstone thesis project. My personal web tools include Porma Studio.</ScrollText>
     </section>
   );
 }

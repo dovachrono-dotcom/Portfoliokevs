@@ -12,7 +12,7 @@ Kevin explicitly requested made-up first-person blogs in simple language. The te
 
 Edit titles, excerpts, paragraphs, category and publication date in that one file. Reading time is calculated from the body. The authored date is October 25, 2026, using Kevin's Asia/Manila date. Nothing has been pushed or deployed.
 
-The two newest stories use Kevin's account of defense day and overnight work with friends: coffee, complaints, laughter, and relief afterward. They do not claim a grade, award, exact defense date, or shared authorship of HerbalAI. October 25 is the publication date, not an asserted defense date. The supplied defense-day photograph is unchanged at `public/blog/capstone-defense-day.png`. Its optional `photo` metadata also displays it uncropped inside the article, with its original dimensions reserved. The overnight story uses a real frame extracted from Kevin's supplied video, replacing the temporary HerbalAI screenshot.
+The two newest stories use Kevin's account of defense day and overnight work with friends: coffee, complaints, laughter, and relief afterward. They do not claim a grade, award, or exact defense date. Kevin clarified on December 2, 2026 that HerbalAI was a three-member thesis project and he was the project manager; the building-HerbalAI article now states that team context. October 25 is the publication date, not an asserted defense date. The supplied defense-day photograph is unchanged at `public/blog/capstone-defense-day.png`. Its optional `photo` metadata also displays it uncropped inside the article, with its original dimensions reserved. The overnight story uses a real frame extracted from Kevin's supplied video, replacing the temporary HerbalAI screenshot.
 
 ## Coffee-story video
 

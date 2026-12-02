@@ -149,7 +149,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "alt": "The HerbalAI homepage, with its forest background and Philippine medicinal-plant library introduction.",
       "position": "left top"
     },
-    "title": "How HerbalAI became my capstone project",
+    "title": "How HerbalAI became our capstone project",
     "excerpt": "What started as a school requirement became a project that kept teaching me new things.",
     "category": "capstone",
     "publishedAt": "2026-10-25",
@@ -157,7 +157,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         "paragraphs": [
           "When I first started thinking about my capstone, my main thought was simple: I need to build something that works. I was not thinking about a perfect website or a long list of features. I just wanted a project I could explain and keep working on without getting lost.",
-          "That project became HerbalAI, a place to learn about Philippine medicinal plants, with an AI assistant and community features. It sounded simple when I described it in one sentence. Building it was a different story."
+          "That project became HerbalAI, a place to learn about Philippine medicinal plants, with an AI assistant and community features. We were a three-member thesis team, and I was the project manager. It sounded simple when I described it in one sentence. Building it was a different story."
         ]
       },
       {

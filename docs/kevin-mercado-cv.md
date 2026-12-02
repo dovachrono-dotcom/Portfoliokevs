@@ -1,28 +1,26 @@
 # KEVIN C. MERCADO
 
+## Contact Info
+
 Cordova, Cebu, Philippines
-
-Mobile no.: +63 981 251 3789
-
-Email: kevinmercado987@gmail.com
-
++63 981 251 3789 | kevinmercado987@gmail.com
 Birthday: January 9, 2005
 
-## Objective:
+## Professional Summary
 
-To find an opportunity where I can use my customer service, food service, and computer skills while learning new responsibilities and supporting the team.
+Customer service experience in food service, cashiering, ticket sales, and water refilling.
+Project manager for HerbalAI, a capstone thesis project with a three-member team.
+Seeking entry-level work with skills in Microsoft Office and web development.
 
-## Summary of Qualifications:
-
-Customer service experience in food service, catering, ticket sales, and water refilling. Skills in Microsoft Office and web development, with teamwork and multitasking.
-
-## WORK EXPERIENCE:
+## Work Experience
 
 ### Head Waiter, Virtucio Caterers
 
 2023 - present
 
-- Lead the service team in communicating with clients and providing attentive service.
+- Lead the service team.
+- Communicate with clients.
+- Provide attentive service.
 
 ### Ticket Seller, Cinias Carnival
 
@@ -34,19 +32,24 @@ July 18 - August 18, 2026
 
 February 6 - June 4, 2022
 
-- Prepared fried food and drinks, handled cashier duties, and helped with general shop tasks.
+- Prepared fried food.
+- Prepared drinks.
+- Handled cashier duties.
+- Supported general shop tasks.
 
 ### Waiter / Dishwasher, Dovasugba
 
 December 22, 2020 - February 17, 2021
 
-- Served customers and washed dishes.
+- Served customers.
+- Washed dishes.
 
 ### Waiter / Dishwasher, Kantana Resto Bar
 
 August 13 - December 29, 2019
 
-- Served customers and washed dishes.
+- Served customers.
+- Washed dishes.
 
 ### Water Refiller, Cave Wellspring Water Refilling Station
 
@@ -54,11 +57,21 @@ January 18 - April 25, 2019
 
 - Refilled water containers.
 
-## EDUCATIONAL BACKGROUND:
+## Skills
+
+- **Service skills:** Customer service, Food preparation, Cashiering, Ticket sales, Multitasking
+
+- **Microsoft Office:** Word, PowerPoint, Excel
+
+- **Web development:** React, Next.js, TypeScript, Tailwind CSS, Node.js, PostgreSQL
+
+## Education
 
 - **College:** Cordova Public College
   Bachelor of Science in Information Technology
   2023 - present
+
+- Project Manager - HerbalAI capstone thesis | 3-member team
 
 - **Senior high school:** Cordova National High School
   Graduated: 2022-2023
@@ -68,16 +81,6 @@ January 18 - April 25, 2019
 
 - **Primary:** Cordova Central School
   Graduated: 2016-2017
-
-## SKILLS:
-
-- **Service & teamwork:** Customer service, Food preparation, Cashiering, Ticket sales, Teamwork, Hardworking, Multitasking, Working with minimal supervision
-
-- **Microsoft Office:** Word, PowerPoint, Excel
-
-- **Web development:** React, Next.js, TypeScript, Tailwind CSS, Node.js, PostgreSQL
-
-## CERTIFICATIONS:
 
 - Creative Web Design | TESDA | June 2024
 

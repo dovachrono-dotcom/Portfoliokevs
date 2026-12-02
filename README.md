@@ -96,7 +96,7 @@ Plain `npm run dev` normally starts at [http://localhost:3000](http://localhost:
 | Theme colors | `app/globals.css` |
 | Header/footer | `components/common/Header.tsx`, `components/common/Footer.tsx` |
 | Downloadable CV | `public/Kevin_Mercado_CV.pdf`; see `docs/cv-maintenance.md` |
-| CV objective, qualifications summary and birthday | `lib/cv.json` |
+| CV summary and birthday | `lib/cv.json` |
 
 ## Add a project
 
